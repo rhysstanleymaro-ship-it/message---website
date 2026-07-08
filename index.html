@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love 💗</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffe4ee,#fff7fb,#ffeef5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+.card{
+    width:90%;
+    max-width:460px;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(8px);
+    padding:35px;
+    border-radius:28px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(255,105,180,.18);
+    animation:fadeIn 1.8s ease;
+    z-index:10;
+}
+
+.top{
+    font-size:45px;
+    margin-bottom:18px;
+    animation:float 3s ease-in-out infinite;
+}
+
+h1{
+    color:#ff4d88;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+p{
+    color:#555;
+    font-size:17px;
+    line-height:1.9;
+}
+
+.footer{
+    margin-top:28px;
+    color:#ff4d88;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.footer span{
+    font-size:26px;
+}
+
+.heart{
+    position:absolute;
+    color:#ff6fa6;
+    animation:rise linear forwards;
+    pointer-events:none;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes rise{
+    from{
+        transform:translateY(100vh) scale(.8);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh) rotate(360deg) scale(1.3);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="top">🍓💗🎀</div>
+
+<h1>Hi, My Love.</h1>
+
+<p>
+
+I made this little page just for you because I wanted to leave you something that you could always come back to whenever you needed a little reminder of how much you mean to me. 🍓💗
+
+<br><br>
+
+Thank you for being part of my life and for every memory we've shared together. Every day with you teaches me something new, and I'm grateful that we're growing side by side.
+
+<br><br>
+
+I know we aren't perfect, and that's okay. What matters most to me is that we continue choosing each other, understanding one another, and moving forward together.
+
+<br><br>
+
+Please always take care of yourself, smile whenever you can, and never forget how precious you are to me.
+
+<br><br>
+
+Thank you for simply being you.
+
+<br><br>
+
+I love you for who you are, my love.
+
+</p>
+
+<div class="footer">
+
+Always,
+
+<br>
+
+<span>🍓💗</span>
+
+</div>
+
+</div>
+
+<script>
+
+const emojis=["💗","🍓","🎀"];
+
+function createEmoji(){
+
+const e=document.createElement("div");
+
+e.className="heart";
+
+e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+e.style.left=Math.random()*100+"vw";
+
+e.style.fontSize=(18+Math.random()*18)+"px";
+
+e.style.animationDuration=(6+Math.random()*5)+"s";
+
+document.body.appendChild(e);
+
+setTimeout(()=>{
+
+e.remove();
+
+},11000);
+
+}
+
+setInterval(createEmoji,700);
+
+</script>
+
+</body>
+</html>
