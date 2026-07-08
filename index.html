@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Love 💗</title>
+<title>🍓 A Little Message For You 💗</title>
 
 <style>
 *{
@@ -113,7 +113,7 @@ p{
 
 <div class="top">🍓💗🎀</div>
 
-<h1>Hi, My Love.</h1>
+<h1>Hi, My Love. 🍓💗</h1>
 
 <p>
 
@@ -147,7 +147,11 @@ Always,
 
 <br>
 
-<span>🍓💗</span>
+Yours,
+
+<br>
+
+<span>Stan 🍓💗</span>
 
 </div>
 
@@ -159,25 +163,23 @@ const emojis=["💗","🍓","🎀"];
 
 function createEmoji(){
 
-const e=document.createElement("div");
+    const e=document.createElement("div");
 
-e.className="heart";
+    e.className="heart";
 
-e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+    e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
 
-e.style.left=Math.random()*100+"vw";
+    e.style.left=Math.random()*100+"vw";
 
-e.style.fontSize=(18+Math.random()*18)+"px";
+    e.style.fontSize=(18+Math.random()*18)+"px";
 
-e.style.animationDuration=(6+Math.random()*5)+"s";
+    e.style.animationDuration=(6+Math.random()*5)+"s";
 
-document.body.appendChild(e);
+    document.body.appendChild(e);
 
-setTimeout(()=>{
-
-e.remove();
-
-},11000);
+    setTimeout(()=>{
+        e.remove();
+    },11000);
 
 }
 
